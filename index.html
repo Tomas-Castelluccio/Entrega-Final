@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrega Final | Tomás Castelluccio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="section">
+        <div class="container">
+            <h1 class="title">Auto <span class="has-text-primary">Plus</span></h1>
+
+            
+             <p class="mensaje"></p>
+
+             <div class="card hide">
+             <h2>👋​ Soy un pop-up</h2>
+             <p>Voy a desaparecer pronto! ⏳​</p>
+             </div>
+             <div class="contenedor">
+             <!-- contenido dinámico -->
+             <p>CARGANDO...⏱️  <i class="fa-solid fa-spinner animation"></i></p>
+             </div>
+            
+            <div class="columns">
+                <div class="column is-4-desktop is-12-tablet">
+                    
+                    <div class="box">
+                        <h3 class="subtitle is-5">Filtros</h3>
+                        <div class="field">
+                            <label class="label">Buscar por marca</label>
+                            <input class="input" type="text" id="search-input" placeholder="Ej: BMW...">
+                        </div>
+                        <div class="field">
+                            <label class="label">Buscar por motor</label>
+                            <input class="input" type="text" id="search-input" placeholder="Ej: V8...">
+                        </div>
+                        <div class="field">
+                            <label class="label">Buscar por año</label>
+                            <input class="input" type="text" id="search-input" placeholder="Ej: 2002...">
+                        </div>
+                        <div class="field">
+                            <label class="label">Buscar por tracción</label>
+                            <input class="input" type="text" id="search-input" placeholder="Ej: FR...">
+                        </div>
+                        <div class="field">
+                            <label class="label">Precio Máximo: <span id="price-value">$500000000</span></label>
+                            <input class="slider is-fullwidth" id="price-range" type="range" min="75" max="500" value="500" step="25">
+                        </div>
+                    </div>
+
+                        <div id="cart-content" class="mb-3"></div>
+
+                        <hr>
+                        <h4 class="is-size-7 has-text-weight-bold mb-2">DATOS DE PAGO</h4>
+                        <div class="field">
+                            <input class="input is-small" type="text" name="cardHolder" placeholder="Nombre del Titular" required>
+                        </div>
+                        <div class="field">
+                            <input class="input is-small" type="text" id="card-number" name="cardNumber" placeholder="0000 0000 0000 0000" required>
+                        </div>
+                        <div class="columns is-mobile">
+                            <div class="column">
+                                <input class="input is-small" type="text" id="card-expiry" name="cardExpiry" placeholder="MM/YY" required>
+                            </div>
+                            <div class="column">
+                                <input class="input is-small" type="text" id="card-cvc" name="cardCvc" placeholder="CVC" required>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="button is-primary is-fullwidth" id="btn-submit" disabled>
+                            Confirmar y Pagar
+                        </button>
+                    </form>
+                </div>
+
+                <div class="column is-8-desktop is-12-tablet">
+                    <div id="room-grid" class="columns is-multiline"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3.3.0/build/global/luxon.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/cleave.js@1.6.0/dist/cleave.min.js"></script>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/procesar_compras.js"></script>
+    <script src="./js/librerias.js"></script>
+</body>
+</html>
